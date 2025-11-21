@@ -4,8 +4,8 @@
 Script de gestion de données avec fonctions Create, Update, Delete
 
 ## Équipe
-- Personne 1 : [Votre nom]
-- Personne 2 : [Nom collègue]
+- Personne 1 : [Mardaci Iskander]
+- Personne 2 : [Bayane]
 
 ## Version
 v1.0.0 - Version initiale
